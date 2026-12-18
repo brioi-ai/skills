@@ -1,0 +1,13 @@
+{
+  "name": "brioi",
+  "version": "1.0.0",
+  "description": "Multimodal AI video/image/audio generation (Muse 2.0, Seedance 2.5, Kling 4.5, Nano Banana 3) and source-verified agent wiring for Freefall, DeskDive, OpenCode, Hermes Agent, Claude Code & Codex.",
+  "author": {
+    "name": "Brioi",
+    "url": "https://brioi.com/en/"
+  },
+  "homepage": "https://brioi.com/en/",
+  "repository": "https://github.com/brioi-ai/skills",
+  "license": "MIT",
+  "skills": "./skills"
+}

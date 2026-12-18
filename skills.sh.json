@@ -1,0 +1,40 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Media Generation",
+      "description": "Atomic model skills for Meta Muse Video/Image 2.0, Seedance 2.5, Kling 4.5, Nano Banana 3 (8K), PixVerse V7, and Seed Audio 1.5.",
+      "skills": [
+        "muse-video-2",
+        "muse-image-2",
+        "seedance-2-5",
+        "kling-4-5",
+        "nano-banana-3",
+        "pixverse-v7",
+        "seed-audio-1-5",
+        "ai-video-generation",
+        "ai-image-generation"
+      ]
+    },
+    {
+      "title": "Agent Setup & Doctor",
+      "description": "Source-verified, non-destructive setup and diagnostics for Freefall, DeskDive, OpenCode, Hermes Agent v12+, Claude Code, Codex, OpenClaw, and CC Switch.",
+      "skills": [
+        "agent-wire",
+        "freefall-setup",
+        "deskdive-setup",
+        "opencode-setup",
+        "hermes-agent-setup"
+      ]
+    },
+    {
+      "title": "Cost & Pricing Intelligence",
+      "description": "Live zero-key pricing queries and multi-provider TCO audits across Official, OpenRouter, RunComfy, Skydive Pro, and Brioi.",
+      "skills": [
+        "ai-api-cost-audit",
+        "brioi-multimodal-api"
+      ]
+    }
+  ]
+}

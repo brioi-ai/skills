@@ -1,0 +1,46 @@
+{
+  "name": "brioi",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI & 16 Agent Skills for Brioi multimodal AI APIs (Muse Video 2.0, Seedance 2.5, Kling 4.5, Nano Banana 3, Claude, GPT-6.3) and source-verified setup for Freefall, DeskDive, OpenCode, Hermes Agent, Claude Code, Codex & CC Switch.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brioi <sales@brioi.com>",
+  "homepage": "https://brioi.com/en/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brioi-ai/skills.git"
+  },
+  "bin": {
+    "brioi": "./bin/brioi.mjs"
+  },
+  "files": [
+    "bin/",
+    "skills/",
+    "benchmarks/",
+    ".claude-plugin/",
+    "skills.sh.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "ai-video",
+    "muse-video-2",
+    "seedance-2-5",
+    "kling-4-5",
+    "nano-banana-3",
+    "agent-skills",
+    "claude-code",
+    "opencode",
+    "hermes-agent",
+    "freefall",
+    "deskdive",
+    "cc-switch",
+    "brioi"
+  ],
+  "scripts": {
+    "test": "node --test test/brioi.test.mjs"
+  }
+}

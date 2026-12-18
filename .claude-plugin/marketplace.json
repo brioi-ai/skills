@@ -1,0 +1,15 @@
+{
+  "name": "brioi-skills",
+  "owner": {
+    "name": "Brioi",
+    "url": "https://brioi.com/en/"
+  },
+  "plugins": [
+    {
+      "name": "brioi",
+      "source": ".",
+      "description": "Brioi 16-skill multimodal AI media studio & agent wiring suite",
+      "version": "1.0.0"
+    }
+  ]
+}

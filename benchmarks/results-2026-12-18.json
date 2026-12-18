@@ -1,0 +1,152 @@
+{
+  "measuredAt": "2026-12-18T03:18:52.271Z",
+  "gateway": "https://vip.brioi.com",
+  "fixture": {
+    "width": 1280,
+    "height": 720,
+    "pngBytes": 7132,
+    "pngSha256": "4535cffe49a8",
+    "deepseekPngBytes": 1270
+  },
+  "results": [
+    {
+      "model": "claude-haiku-5-5",
+      "protocol": "anthropic:/v1/messages",
+      "targetTools": [
+        "Freefall",
+        "DeskDive",
+        "OpenCode",
+        "Hermes Agent"
+      ],
+      "turn1": {
+        "ok": true,
+        "status": 200,
+        "ttftMs": 5167,
+        "totalMs": 5571,
+        "inputTokens": 2177,
+        "outputTokens": 98,
+        "cacheCreate": 2792,
+        "cacheRead": 0,
+        "toolCalled": true,
+        "preview": ""
+      },
+      "turn2": {
+        "ok": true,
+        "status": 200,
+        "ttftMs": 2702,
+        "totalMs": 3399,
+        "inputTokens": 2174,
+        "outputTokens": 95,
+        "cacheCreate": 0,
+        "cacheRead": 2792,
+        "toolCalled": true,
+        "preview": ""
+      }
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "protocol": "anthropic:/v1/messages",
+      "targetTools": [
+        "Freefall",
+        "DeskDive",
+        "OpenCode",
+        "Hermes Agent"
+      ],
+      "turn1": {
+        "ok": true,
+        "status": 200,
+        "ttftMs": 4947,
+        "totalMs": 5157,
+        "inputTokens": 1222,
+        "outputTokens": 135,
+        "cacheCreate": 3744,
+        "cacheRead": 0,
+        "toolCalled": true,
+        "preview": "I'll click the gold button in the bottom-right of the modal."
+      },
+      "turn2": {
+        "ok": true,
+        "status": 200,
+        "ttftMs": 1855,
+        "totalMs": 3106,
+        "inputTokens": 2,
+        "outputTokens": 43,
+        "cacheCreate": 1948,
+        "cacheRead": 0,
+        "toolCalled": true,
+        "preview": "I can see the screenshot clearly. There's a gray cancel button to the left of th"
+      }
+    },
+    {
+      "model": "gpt-6-luna",
+      "protocol": "openai:/v1/chat/completions",
+      "targetTools": [
+        "Freefall",
+        "DeskDive"
+      ],
+      "ok": true,
+      "status": 200,
+      "ttftMs": 3867,
+      "totalMs": 4375,
+      "inputTokens": 1212,
+      "outputTokens": 32,
+      "cacheRead": 0,
+      "toolCalled": true,
+      "preview": ""
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "protocol": "openai:/v1/responses",
+      "targetTools": [
+        "DeskDive",
+        "OpenCode",
+        "Codex",
+        "Hermes Agent"
+      ],
+      "ok": true,
+      "status": 200,
+      "ttftMs": 4976,
+      "totalMs": 5158,
+      "inputTokens": 1300,
+      "outputTokens": 32,
+      "cacheRead": 0,
+      "toolCalled": true,
+      "preview": ""
+    },
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "protocol": "openai:/v1/chat/completions",
+      "targetTools": [
+        "DeskDive",
+        "Freefall",
+        "Hermes Agent"
+      ],
+      "ok": true,
+      "status": 200,
+      "ttftMs": 7185,
+      "totalMs": 7185,
+      "inputTokens": 549,
+      "outputTokens": 220,
+      "cacheRead": 0,
+      "toolCalled": false,
+      "preview": ""
+    },
+    {
+      "model": "gemini-3.8-flash",
+      "protocol": "openai:/v1/chat/completions",
+      "targetTools": [
+        "Freefall",
+        "DeskDive"
+      ],
+      "ok": true,
+      "status": 200,
+      "ttftMs": 8280,
+      "totalMs": 8280,
+      "inputTokens": 1226,
+      "outputTokens": 273,
+      "cacheRead": 0,
+      "toolCalled": true,
+      "preview": ""
+    }
+  ]
+}

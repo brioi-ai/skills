@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Run CLI unit tests
+        run: npm test
+      - name: Verify all SKILL.md frontmatter & skills.sh.json
+        run: |
+          node -e '
+            import fs from "node:fs";
+            import path from "node:path";
+            const cfg = JSON.parse(fs.readFileSync("skills.sh.json", "utf8"));
+            const dirs = fs.readdirSync("skills", { withFileTypes: true }).filter(d => d.isDirectory()).map(d => d.name).sort();
+            const grouped = cfg.groupings.flatMap(g => g.skills).sort();
+            if (JSON.stringify(dirs) !== JSON.stringify(grouped)) {
+              throw new Error(`skills/ (${dirs.length}) != skills.sh.json (${grouped.length})`);
+            }
+            if (fs.existsSync("SKILL.md")) throw new Error("Root SKILL.md must not exist (short-circuits npx skills discovery)");
+            for (const d of dirs) {
+              const md = fs.readFileSync(path.join("skills", d, "SKILL.md"), "utf8");
+              if (!md.startsWith("---\nname: " + d + "\n")) throw new Error(`Invalid frontmatter in skills/${d}/SKILL.md`);
+            }
+            console.log(`Verified ${dirs.length} skills + skills.sh.json + 0 root short-circuit`);
+          '
