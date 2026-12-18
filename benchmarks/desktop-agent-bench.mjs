@@ -3,19 +3,36 @@
 // Measures real TTFT, total latency, vision+tool-call accuracy, prompt-cache hit, and exact cost.
 // Usage:
 //   BRIOI_API_KEY=sk-... node desktop-agent-bench.mjs [--base-url https://vip.brioi.com] [--out results.json]
+//   (Also accepts API_KEY / OPENAI_API_KEY / ANTHROPIC_API_KEY and BASE_URL / OPENAI_BASE_URL / ANTHROPIC_BASE_URL.)
 
 import { createHash } from 'node:crypto'
 import { writeFileSync } from 'node:fs'
 import { deflateSync } from 'node:zlib'
 
-const BASE_URL = (process.env.BRIOI_BASE_URL || 'https://vip.brioi.com').replace(/\/+$/, '')
-const API_KEY = process.env.BRIOI_API_KEY || ''
+function getArg(flag) {
+  const idx = process.argv.indexOf(flag)
+  return idx > -1 && process.argv[idx + 1] ? process.argv[idx + 1] : null
+}
+
+const rawBase =
+  getArg('--base-url') ||
+  process.env.BRIOI_BASE_URL ||
+  process.env.BASE_URL ||
+  process.env.OPENAI_BASE_URL ||
+  process.env.ANTHROPIC_BASE_URL ||
+  'https://vip.brioi.com'
+const BASE_URL = rawBase.replace(/\/+$/, '').replace(/\/v1$/, '')
+const API_KEY =
+  process.env.BRIOI_API_KEY ||
+  process.env.API_KEY ||
+  process.env.OPENAI_API_KEY ||
+  process.env.ANTHROPIC_API_KEY ||
+  ''
 if (!API_KEY) {
-  console.error('Missing BRIOI_API_KEY env var')
+  console.error('Missing API key (set BRIOI_API_KEY, API_KEY, OPENAI_API_KEY, or ANTHROPIC_API_KEY)')
   process.exit(1)
 }
-const outArgIdx = process.argv.indexOf('--out')
-const OUT_PATH = outArgIdx > -1 ? process.argv[outArgIdx + 1] : null
+const OUT_PATH = getArg('--out')
 
 // Generate a deterministic 1280x720 desktop UI PNG (toolbar + modal + Confirm/Cancel buttons)
 // Pure zero-dependency PNG encoder so anyone can reproduce without sharp/canvas/ffmpeg.
