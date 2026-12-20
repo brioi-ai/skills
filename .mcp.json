@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "brioi": {
+      "type": "http",
+      "url": "https://mcp.brioi.com/mcp"
+    }
+  }
+}
