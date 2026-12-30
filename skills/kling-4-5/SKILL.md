@@ -7,14 +7,14 @@ allowed-tools: Bash(brioi *) Bash(node *) Bash(curl *)
 metadata:
   author: brioi
   homepage: https://brioi.com/en/
-  synced: "2026-12-18"
+  synced: "2026-12-30"
 ---
 
 # Kling 4.5 Preview Video API (Brioi)
 
 Run fast 480p motion drafts and upscale locked shots to 1080p via Brioi's unified `POST https://vip.brioi.com/v1/videos`.
 
-- Live rate (2026-12-18): **From $0.0297 / sec (¥0.198 CNY)**
+- Live rate (2026-12-30): **From $0.0297 / sec (¥0.198 CNY)**
 - Playground & guide: [Kling 4.5 Preview](https://brioi.com/en/models/kling-4-5-preview/?utm_source=skills.sh&utm_medium=skill&utm_campaign=kling-4-5&utm_content=model) · [Kling 4.5 API Guide](https://brioi.com/en/articles/kling-4-5-api/?utm_source=skills.sh&utm_medium=skill&utm_campaign=kling-4-5&utm_content=guide) · [Docs](https://brioi.com/en/docs/kling-4-5-preview-video-generation/?utm_source=skills.sh&utm_medium=skill&utm_campaign=kling-4-5&utm_content=docs)
 
 ## Usage

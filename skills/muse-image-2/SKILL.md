@@ -7,14 +7,14 @@ allowed-tools: Bash(brioi *) Bash(node *) Bash(curl *)
 metadata:
   author: brioi
   homepage: https://brioi.com/en/
-  synced: "2026-12-18"
+  synced: "2026-12-30"
 ---
 
 # Meta Muse Image 2.0 API (Brioi)
 
 Native 2K generation and multi-reference image editing (up to 10 reference images at no extra per-image ref fee) over OpenAI-compatible `/v1/images/generations` and `/v1/images/edits`.
 
-- Live rate (2026-12-18): **$0.0075 / call (¥0.05 CNY)**
+- Live rate (2026-12-30): **$0.0075 / call (¥0.05 CNY)**
 - Playground & comparison: [Muse Image 2.0](https://brioi.com/en/models/muse-image-2/?utm_source=skills.sh&utm_medium=skill&utm_campaign=muse-image-2&utm_content=model) · [Muse Image 2 vs GPT Image 2](https://brioi.com/en/vs/muse-image-2-vs-gpt-image-2/?utm_source=skills.sh&utm_medium=skill&utm_campaign=muse-image-2&utm_content=vs) · [Docs](https://brioi.com/en/docs/muse-image-2/?utm_source=skills.sh&utm_medium=skill&utm_campaign=muse-image-2&utm_content=docs)
 
 ## Usage

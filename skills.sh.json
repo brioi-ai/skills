@@ -6,11 +6,13 @@
       "title": "Media Generation",
       "description": "Atomic model skills for Meta Muse Video/Image 2.0, Seedance 2.5, Kling 4.5, Nano Banana 3 (8K), PixVerse V7, and Seed Audio 1.5.",
       "skills": [
+        "magi-2-5",
         "muse-video-2",
         "muse-image-2",
         "seedance-2-5",
         "kling-4-5",
         "nano-banana-3",
+        "seedance-2-6",
         "pixverse-v7",
         "seed-audio-1-5",
         "ai-video-generation",

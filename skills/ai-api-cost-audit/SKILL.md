@@ -7,7 +7,7 @@ allowed-tools: Bash(brioi *) Bash(node *) Bash(curl *)
 metadata:
   author: brioi
   homepage: https://brioi.com/en/
-  synced: "2026-12-18"
+  synced: "2026-12-30"
 ---
 
 # Multi-Provider AI API Cost Auditor
