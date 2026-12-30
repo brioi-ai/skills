@@ -4,9 +4,9 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Node.js >=20](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org)
 
-16 focused **Agent Skills** (`SKILL.md` + `skills.sh.json` + `.claude-plugin`) and a **zero-dependency Node.js CLI (`brioi`)** for:
+18 focused **Agent Skills** (`SKILL.md` + `skills.sh.json` + `.claude-plugin`) and a **zero-dependency Node.js CLI (`brioi`)** for:
 
-1. **Generating production video, image, and audio straight from your coding agent** — Meta **Muse Video 2.0** (`4–30s`, `21:9`, up to 20 images + 5 videos + 5 audios, output-only billing from `$0.0098/s`), **Muse Image 2.0**, **Seedance 2.5** (`480p–4K`), **Kling 4.5 Preview**, **Nano Banana 3** (`1K–8K`), **PixVerse V7**, and **Seed Audio 1.5**.
+1. **Generating production video, image, and audio straight from your coding agent** — Sand AI **MAGI-2.5** (`4–30s` `1080p` native audio, up to **70 multimodal refs**: 50 images + 10 videos + 10 audio clips, `$0.0735/s` base & flat `1.6×` video-ref billing with zero stacked input duration), **Seedance 2.6 / 2.5** (`480p–4K`), Meta **Muse Video 2.0** (`4–30s`, `21:9`, output-only billing from `$0.0098/s`), **Muse Image 2.0**, **Kling 4.5 Preview**, **Nano Banana 3** (`1K–8K`), **PixVerse V7**, and **Seed Audio 1.5**.
 2. **Source-verified, non-destructive agent wiring & diagnostics** — **Freefall**, **DeskDive**, **OpenCode**, **Hermes Agent v12+**, **Claude Code**, **Codex CLI**, **OpenClaw**, and validated **`ccswitch://`** one-click deeplinks.
 3. **Neutral multi-provider TCO cost auditing** — compare Official Direct vs OpenRouter (+5.5% fee) vs RunComfy (`$0.53/counted-sec`) vs ChatGPT Pro Skydive (`$100+/mo`) vs live Brioi rates (`0` API key required).
 
@@ -20,10 +20,12 @@
 ### 1. Directly from `brioi.com` (Official Well-Known Discovery v0.2.0)
 
 ```bash
-# Install all 16 skills directly from https://brioi.com:
+# Install all 18 skills directly from https://brioi.com:
 npx skills add https://brioi.com
 
 # Or install a single focused skill:
+npx skills add https://brioi.com --skill magi-2-5
+npx skills add https://brioi.com --skill seedance-2-6
 npx skills add https://brioi.com --skill muse-video-2
 npx skills add https://brioi.com --skill freefall-setup
 npx skills add https://brioi.com --skill agent-wire
@@ -75,10 +77,10 @@ Reproduce directly against any OpenAI/Anthropic-compatible gateway with `BRIOI_A
 
 ---
 
-## All 16 Skills
+## All 18 Skills
 
-### Media Generation (9)
-- `muse-video-2` · `muse-image-2` · `seedance-2-5` · `kling-4-5` · `nano-banana-3` · `pixverse-v7` · `seed-audio-1-5` · `ai-video-generation` · `ai-image-generation`
+### Media Generation (11)
+- `magi-2-5` · `seedance-2-6` · `muse-video-2` · `muse-image-2` · `seedance-2-5` · `kling-4-5` · `nano-banana-3` · `pixverse-v7` · `seed-audio-1-5` · `ai-video-generation` · `ai-image-generation`
 
 ### Agent Setup & Doctor (5)
 - `agent-wire` · `freefall-setup` · `deskdive-setup` · `opencode-setup` · `hermes-agent-setup`
@@ -90,7 +92,8 @@ Reproduce directly against any OpenAI/Anthropic-compatible gateway with `BRIOI_A
 
 ## Links
 
-- Live Pricing JSON (zero key): `https://brioi.com/pricing/data.json`
+- Live Pricing JSON (zero key): `https://brioi.com/pricing/data.json` · MAGI-2.5 6-Platform Benchmark JSON: `https://brioi.com/pricing/magi-2-5.json`
+- MAGI-2.5 Interactive Cost Calculator: `https://brioi.com/en/tools/magi-2-5-cost-calculator/`
 - Interactive Integrations & CC Switch 1-Click Importer: `https://brioi.com/en/integrations/`
 - Free Browser Playground: `https://brioi.com/en/models/`
 - Reproducible Benchmark Report & `data.json`: `https://brioi.com/en/articles/skydive-alternatives-benchmark/`
